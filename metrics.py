@@ -8,5 +8,14 @@ def accuracy(tpositive,tnegative,fpositive,fnegative):
     except ZeroDivisionError:
         print("Type a Non-Zero number")
 
- 
-print(accuracy(40,45,5,10))
+def precision(tpositive,tnegative,fpositive,fnegative):
+    try:
+        return float((tpositive)/(tpositive+fpositive))
+    except TypeError:
+            print("Type a valid number")
+    except ZeroDivisionError:
+            print("Type a Non-Zero number")
+
+
+# print(accuracy(40,45,5,10))
+print(precision(40,45,5,10))
