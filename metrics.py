@@ -24,7 +24,19 @@ def recall(tpositive,tnegative,fpositive,fnegative):
     except ZeroDivisionError:
             print("Type a Non-Zero number")
 
+def f1_score(tp,tn,fp,fn):
+    try:
+        return float(
+              2*(
+                (precision(tp,tn,fp,fn)*recall(tp,tn,fp,fn))/(precision(tp,tn,fp,fn)+recall(tp,tn,fp,fn))
+               )
+              )
+    except TypeError:
+                 print("Type a valid number")
+    except ZeroDivisionError:
+                 print("Type a Non-Zero number")
 
 # print(accuracy(40,45,5,10))
 # print(precision(40,45,5,10))
-print(recall(40,45,5,10))
+# print(recall(40,45,5,10))
+# print(f1_score(40,45,5,10))
