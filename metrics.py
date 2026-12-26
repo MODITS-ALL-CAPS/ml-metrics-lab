@@ -37,7 +37,9 @@ def f1_score(tp,tn,fp,fn):
                  print("Type a Non-Zero number")
 
 if __name__=="__main__":
-    print("Accuracy:",round(accuracy(40,45,5,10)))
-    print("Precision:",round(precision(40,45,5,10)))
-    print("Recall:",round(recall(40,45,5,10)))
-    print("F1 Score:",round(f1_score(40,45,5,10)))
+    print("Accuracy:",round(accuracy(40,45,5,10),ndigits=3))
+    print("Precision:",round(precision(40,45,5,10),ndigits=3))
+    print("Recall:",round(recall(40,45,5,10),ndigits=3))
+    print("F1 Score:",round(f1_score(40,45,5,10),ndigits=3))
+
+    
