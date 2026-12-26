@@ -36,7 +36,8 @@ def f1_score(tp,tn,fp,fn):
     except ZeroDivisionError:
                  print("Type a Non-Zero number")
 
-# print(accuracy(40,45,5,10))
-# print(precision(40,45,5,10))
-# print(recall(40,45,5,10))
-# print(f1_score(40,45,5,10))
+if __name__=="__main__":
+    print(accuracy(40,45,5,10))
+    print(precision(40,45,5,10))
+    print(recall(40,45,5,10))
+    print(f1_score(40,45,5,10))
