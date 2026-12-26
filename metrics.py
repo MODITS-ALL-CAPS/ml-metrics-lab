@@ -16,6 +16,15 @@ def precision(tpositive,tnegative,fpositive,fnegative):
     except ZeroDivisionError:
             print("Type a Non-Zero number")
 
+def recall(tpositive,tnegative,fpositive,fnegative):
+    try:
+        return float((tpositive)/(tpositive+fnegative))
+    except TypeError:
+            print("Type a valid number")
+    except ZeroDivisionError:
+            print("Type a Non-Zero number")
+
 
 # print(accuracy(40,45,5,10))
-print(precision(40,45,5,10))
+# print(precision(40,45,5,10))
+print(recall(40,45,5,10))
